@@ -12,19 +12,20 @@
         </a>
         <search>
             <form action="./search">
-                <label for="product">
-                    <input type="search" id="product" placeholder="Digite o nome do produto"/>
-                </label>
+                    <input type="search" id="product" name="q" placeholder="Digite o nome do produto" aria-label="Produto"/>  
                 <button type="submit">Pesquisar</button>
             </form> <!-- Definir a ação para uma página diferente, como resultado de pesquisa -->
         </search>
-        <label for="account">
-            <a href="./login">Login</a>
-        </label>
-        <label for="cart">
-            <a href="./cart">Carrinho</a> <!-- Sei que tem carrinhos que mostram uma aba pequena antes de clicar para mostrar o carrinho completo, mas não encontrei isso no MDN...
-            por enquanto vou deixar assim.-->
-        </label>
+        
+        <ul>
+            <li>
+                <a href="./login">Login</a>
+            </li>
+            <li>
+                <a href="./cart">Carrinho</a>
+            </li>
+        </ul>
+        
     </header>
 </body>
 </html>
