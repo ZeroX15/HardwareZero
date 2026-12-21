@@ -1,31 +1,48 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HardwareZero</title>
 </head>
+
 <body>
-    <header> <!-- Eu tava olhando a documentação do MDN e alguns exemplos continham o header, demorei pra perceber que header é cabeçalho em ingles -->
-        <a href="./"> <!-- Essa é a logo provisória, aqui quando clica na logo, deveria ir para a página inicial, sempre -->
+    <header>
+        <!-- Eu tava olhando a documentação do MDN e alguns exemplos continham o header, demorei pra perceber que header é cabeçalho em ingles -->
+        <a href="./">
+            <!-- Essa é a logo provisória, aqui quando clica na logo, deveria ir para a página inicial, sempre -->
             <h1>HardwareZero</h1>
         </a>
         <search>
-            <form action="./search">
-                    <input type="search" id="product" name="q" placeholder="Digite o nome do produto" aria-label="Produto"/>  
+            <form action="./pesquisa">
+                <input type="search" id="produto" name="q" placeholder="Digite o nome do produto"
+                    aria-label="Produto" />
                 <button type="submit">Pesquisar</button>
             </form> <!-- Definir a ação para uma página diferente, como resultado de pesquisa -->
         </search>
-        
         <ul>
             <li>
                 <a href="./login">Login</a>
             </li>
             <li>
-                <a href="./cart">Carrinho</a>
+                <a href="./carrinho">Carrinho</a>
             </li>
         </ul>
-        
+        <nav aria-label="Categorias de produtos">
+            <ul> <!-- Normalmente, nas lojas de hardware, tem uma lista colapsável chamada de Departamentos, mas para o nosso exemplo (por enquanto) vai ser toda a barra de navegação de categorias-->
+                <li>
+                    <a href="./hardware">Hardware</a>
+                </li>
+                <li>
+                    <a href="./perifericos">Periféricos</a>
+                </li>
+                <li>
+                    <a href="./computadores">Computadores</a>
+                </li>
+            </ul>
+        </nav>
     </header>
 </body>
+
 </html>
